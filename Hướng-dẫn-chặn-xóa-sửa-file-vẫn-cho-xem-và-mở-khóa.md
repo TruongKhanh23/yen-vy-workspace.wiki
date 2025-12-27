@@ -1,5 +1,5 @@
 Chạy Command Prompt (Run as Administrator):
-icacls "C:\path\to\important.txt" /deny Users:(W,M,D)
+`icacls "C:\path\to\important.txt" /deny Users:(W,M,D)`
 
 Gỡ chặn khi cần
-icacls "C:\path\to\important.txt" /remove:d Users
+`icacls "C:\path\to\important.txt" /remove:d Users`
