@@ -12,7 +12,7 @@ Gỡ chặn khi cần
 Thay vào đó:
 
 ✔️ Chỉ dùng Read-only attribute
-attrib +R .gitignore
+`attrib +R .gitignore`
 
 
 ✅ Kết quả:
@@ -25,4 +25,4 @@ Git vẫn đọc bình thường
 
 📌 Muốn sửa lại:
 
-attrib -R .gitignore
+`attrib -R .gitignore`
