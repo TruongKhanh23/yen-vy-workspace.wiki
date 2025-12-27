@@ -12,6 +12,7 @@ Gỡ chặn khi cần
 Thay vào đó:
 
 ✔️ Chỉ dùng Read-only attribute
+
 `attrib +R .gitignore`
 
 
