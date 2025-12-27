@@ -29,3 +29,4 @@ Git vẫn đọc bình thường
 📌 Muốn sửa lại:
 
 `attrib -R .gitignore`
+attrib -R "C:\path\to\file.ext"
