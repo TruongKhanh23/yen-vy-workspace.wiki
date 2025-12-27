@@ -15,6 +15,8 @@ Thay vào đó:
 
 `attrib +R .gitignore`
 
+`attrib +R "C:\path\to\file.ext"`
+
 
 ✅ Kết quả:
 
